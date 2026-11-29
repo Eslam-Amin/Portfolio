@@ -34,6 +34,7 @@
     "tools": [
       "Docker",
       "Kafka",
+      "BullMQ",
       "Prisma",
       "TypeORM",
       "GORM",
@@ -81,6 +82,7 @@
           "Redis",
           "Docker",
           "Kafka",
+          "BullMQ",
           "Prisma",
           "TypeORM",
           "GORM",

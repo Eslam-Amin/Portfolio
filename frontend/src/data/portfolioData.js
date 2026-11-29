@@ -31,6 +31,7 @@ export const skills = {
   tools: [
     "Docker",
     "Kafka",
+    "BullMQ",
     "Prisma",
     "TypeORM",
     "GORM",
