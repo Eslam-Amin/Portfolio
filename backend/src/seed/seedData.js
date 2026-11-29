@@ -48,6 +48,7 @@ const skills = {
   tools: [
     "Docker",
     "Kafka",
+    "BullMQ",
     "Prisma",
     "TypeORM",
     "GORM",
@@ -95,6 +96,7 @@ const skills = {
         "Redis",
         "Docker",
         "Kafka",
+        "BullMQ",
         "Prisma",
         "TypeORM",
         "GORM",
@@ -125,13 +127,22 @@ const skills = {
 
 const experience = [
   {
+    company: "Eveenty",
+    role: "Mid-Level Backend Developer",
+    duration: "July 2026 - Present",
+    type: "Remote",
+    description:
+      "Engineering scalable backend services and asynchronous distributed workflows for event technology solutions in Toronto, Canada. Leveraging Node.js, Express.js, TypeScript, PostgreSQL, and TypeORM for performant relational data modeling, Redis and BullMQ for reliable background job processing and message queues, Jest for robust test coverage, and Docker for containerized deployment.",
+    order: 1
+  },
+  {
     company: "OneFurever",
     role: "Backend Developer",
     duration: "Dec 2025 - Present",
     type: "Remote",
     description:
       "Leading the architectural refactoring of a pet-focused social media platform, migrating from traditional routes to a Modular Architecture. Enhanced system performance and reliability by implementing a dedicated Service Layer to decouple business logic from controllers.",
-    order: 1
+    order: 2
   },
   {
     company: "AIM Technologies",
@@ -140,7 +151,7 @@ const experience = [
     type: "Hybrid",
     description:
       "Developed a Social Media Listening Tool using MERN Stack and NestJS. Focused on enhancing tool performance, resolving critical production issues, and assisting in the complete rebranding of the tool's architecture.",
-    order: 2
+    order: 3
   },
   {
     company: "Neon",
@@ -149,7 +160,7 @@ const experience = [
     type: "On-Site",
     description:
       "Developed scalable web applications for E-Commerce and E-Learning platforms. Optimized database performance by indexing MongoDB and MySQL queries, significantly reducing system latency. Debugged and resolved complex errors to ensure platform stability.",
-    order: 3
+    order: 4
   },
   {
     company: "Amwal",
@@ -158,7 +169,7 @@ const experience = [
     type: "Remote",
     description:
       "Built a Supply Chain Finance service. Successfully migrated legacy raw MySQL queries to TypeORM repositories for maintainability. Implemented class-validator for strict HTTP request validation and collaborated on security enhancements using JWT.",
-    order: 4
+    order: 5
   }
 ];
 
