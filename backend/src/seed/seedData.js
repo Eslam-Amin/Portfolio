@@ -151,7 +151,7 @@ const experience = [
     role: "Software Engineer",
     duration: "June 2025 - Nov 2025",
     type: "Hybrid",
-    location: "Cairo, Egypt",
+    location: "Maadi, Egypt",
     description:
       "Developed a Social Media Listening Tool using MERN Stack and NestJS. Focused on enhancing tool performance, resolving critical production issues, and assisting in the complete rebranding of the tool's architecture.",
     order: 3
@@ -171,7 +171,7 @@ const experience = [
     role: "Backend Developer",
     duration: "Mar 2025 - Apr 2025",
     type: "Remote",
-    location: "Riyadh, Saudi Arabia",
+    location: "Cairo, Egypt",
     description:
       "Built a Supply Chain Finance service. Successfully migrated legacy raw MySQL queries to TypeORM repositories for maintainability. Implemented class-validator for strict HTTP request validation and collaborated on security enhancements using JWT.",
     order: 5
