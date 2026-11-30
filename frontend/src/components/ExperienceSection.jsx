@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { useQuery } from "@tanstack/react-query";
+import { MapPin } from "lucide-react";
 import SectionTitle from "./SectionTitle";
 import { ExperienceShimmer } from "./Shimmer";
 import { fetchWorkExperience, getFallbackSectionData } from "../services/api";
@@ -72,8 +73,23 @@ const ExperienceSection = () => {
                   @ {job.company}
                 </span>
               </h3>
-              <p className="font-mono text-sm text-slate-500 mb-2">
-                {job.duration} | {job.type}
+              <p className="font-mono text-sm text-slate-500 mb-2 flex flex-wrap items-center gap-x-2">
+                <span>{job.duration}</span>
+                {job.type && (
+                  <>
+                    <span>|</span>
+                    <span>{job.type}</span>
+                  </>
+                )}
+                {job.location && (
+                  <>
+                    <span>•</span>
+                    <span className="inline-flex items-center gap-1">
+                      <MapPin size={13} className="text-slate-400 dark:text-slate-500" />
+                      {job.location}
+                    </span>
+                  </>
+                )}
               </p>
               <p className="text-slate-600 dark:text-slate-400">
                 {job.description}
