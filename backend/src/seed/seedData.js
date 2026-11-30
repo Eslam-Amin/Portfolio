@@ -131,6 +131,7 @@ const experience = [
     role: "Mid-Level Backend Developer",
     duration: "July 2026 - Present",
     type: "Remote",
+    location: "Toronto, Canada",
     description:
       "Engineering scalable backend services and asynchronous distributed workflows for event technology solutions in Toronto, Canada. Leveraging Node.js, Express.js, TypeScript, PostgreSQL, and TypeORM for performant relational data modeling, Redis and BullMQ for reliable background job processing and message queues, Jest for robust test coverage, and Docker for containerized deployment.",
     order: 1
@@ -140,6 +141,7 @@ const experience = [
     role: "Backend Developer",
     duration: "Dec 2025 - Present",
     type: "Remote",
+    location: "Cairo, Egypt",
     description:
       "Leading the architectural refactoring of a pet-focused social media platform, migrating from traditional routes to a Modular Architecture. Enhanced system performance and reliability by implementing a dedicated Service Layer to decouple business logic from controllers.",
     order: 2
@@ -149,6 +151,7 @@ const experience = [
     role: "Software Engineer",
     duration: "June 2025 - Nov 2025",
     type: "Hybrid",
+    location: "Cairo, Egypt",
     description:
       "Developed a Social Media Listening Tool using MERN Stack and NestJS. Focused on enhancing tool performance, resolving critical production issues, and assisting in the complete rebranding of the tool's architecture.",
     order: 3
@@ -158,6 +161,7 @@ const experience = [
     role: "Backend Developer",
     duration: "May 2024 - June 2025",
     type: "On-Site",
+    location: "Cairo, Egypt",
     description:
       "Developed scalable web applications for E-Commerce and E-Learning platforms. Optimized database performance by indexing MongoDB and MySQL queries, significantly reducing system latency. Debugged and resolved complex errors to ensure platform stability.",
     order: 4
@@ -167,6 +171,7 @@ const experience = [
     role: "Backend Developer",
     duration: "Mar 2025 - Apr 2025",
     type: "Remote",
+    location: "Riyadh, Saudi Arabia",
     description:
       "Built a Supply Chain Finance service. Successfully migrated legacy raw MySQL queries to TypeORM repositories for maintainability. Implemented class-validator for strict HTTP request validation and collaborated on security enhancements using JWT.",
     order: 5

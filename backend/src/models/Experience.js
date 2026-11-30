@@ -6,6 +6,7 @@ const experienceSchema = new mongoose.Schema(
     role: { type: String, required: true },
     duration: { type: String, required: true },
     type: { type: String, default: "On-Site" },
+    location: { type: String, default: "" },
     description: { type: String, required: true },
     order: { type: Number, default: 0 }
   },
