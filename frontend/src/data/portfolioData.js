@@ -103,6 +103,30 @@ export const experience = [
 
 export const projects = [
   {
+    title: "nestjs-did-you-mean",
+    desc: "Production-ready, zero-dependency 404 route suggester npm package for NestJS applications. Supports both Express and Fastify adapters with fuzzy path matching, Swagger/OpenAPI integration, and dual ESM/CJS builds.",
+    tech: ["NestJS", "TypeScript", "Node.js", "Express", "Fastify", "npm"],
+    github: "https://github.com/Eslam-Amin/nestjs-did-you-mean",
+    link: "https://www.npmjs.com/package/nestjs-did-you-mean",
+    date: "2026"
+  },
+  {
+    title: "express-did-you-mean",
+    desc: "Zero-dependency Express.js middleware npm package that intercepts 404 requests and suggests the closest matching routes using fuzzy string similarity. Ships with TypeScript definitions and dual ESM/CJS module support.",
+    tech: ["Node.js", "Express", "TypeScript", "JavaScript", "npm"],
+    github: "https://github.com/Eslam-Amin/express-did-you-mean",
+    link: "https://www.npmjs.com/package/express-did-you-mean",
+    date: "2026"
+  },
+  {
+    title: "go-didyoumean",
+    desc: "Open-source Go library providing UTF-8-aware string similarity algorithms (Levenshtein, Jaro-Winkler), URL path normalization with dynamic route parameters, and candidate ranking for intelligent \"Did you mean?\" route and command suggestions.",
+    tech: ["Golang", "Go Modules", "Algorithms", "Unit Testing"],
+    github: "https://github.com/eslam-amin/go-didyoumean",
+    link: "https://pkg.go.dev/github.com/eslam-amin/go-didyoumean",
+    date: "2026"
+  },
+  {
     title: "SkyDrop (Go Replica)",
     desc: "Complete backend replica of SkyDrop from Node.js to Golang to improve system stability. Leveraged Go's static typing and efficient memory management to create a more robust and maintainable architecture.",
     tech: ["Golang", "Gin", "PostgreSQL", "GORM", "Docker", "Docker Compose"],

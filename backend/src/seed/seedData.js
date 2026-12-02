@@ -180,12 +180,39 @@ const experience = [
 
 const projects = [
   {
+    title: "nestjs-did-you-mean",
+    desc: "Production-ready, zero-dependency 404 route suggester npm package for NestJS applications. Supports both Express and Fastify adapters with fuzzy path matching, Swagger/OpenAPI integration, and dual ESM/CJS builds.",
+    tech: ["NestJS", "TypeScript", "Node.js", "Express", "Fastify", "npm"],
+    github: "https://github.com/Eslam-Amin/nestjs-did-you-mean",
+    link: "https://www.npmjs.com/package/nestjs-did-you-mean",
+    date: "2026",
+    order: 1
+  },
+  {
+    title: "express-did-you-mean",
+    desc: "Zero-dependency Express.js middleware npm package that intercepts 404 requests and suggests the closest matching routes using fuzzy string similarity. Ships with TypeScript definitions and dual ESM/CJS module support.",
+    tech: ["Node.js", "Express", "TypeScript", "JavaScript", "npm"],
+    github: "https://github.com/Eslam-Amin/express-did-you-mean",
+    link: "https://www.npmjs.com/package/express-did-you-mean",
+    date: "2026",
+    order: 2
+  },
+  {
+    title: "go-didyoumean",
+    desc: "Open-source Go library providing UTF-8-aware string similarity algorithms (Levenshtein, Jaro-Winkler), URL path normalization with dynamic route parameters, and candidate ranking for intelligent \"Did you mean?\" route and command suggestions.",
+    tech: ["Golang", "Go Modules", "Algorithms", "Unit Testing"],
+    github: "https://github.com/eslam-amin/go-didyoumean",
+    link: "https://pkg.go.dev/github.com/eslam-amin/go-didyoumean",
+    date: "2026",
+    order: 3
+  },
+  {
     title: "SkyDrop (Go Replica)",
     desc: "Complete backend replica of SkyDrop from Node.js to Golang to improve system stability. Leveraged Go's static typing and efficient memory management to create a more robust and maintainable architecture.",
     tech: ["Golang", "Gin", "PostgreSQL", "GORM", "Docker", "Docker Compose"],
     github: "https://github.com/Eslam-Amin/drone-delivery-backend-golang",
     date: "2026",
-    order: 1
+    order: 4
   },
   {
     title: "SkyDrop (Node.js)",
@@ -202,7 +229,7 @@ const projects = [
     ],
     github: "https://github.com/Eslam-Amin/drone-delivery-backend-node.js",
     date: "2026",
-    order: 2
+    order: 5
   },
   {
     title: "Event Management API",
@@ -210,7 +237,7 @@ const projects = [
     tech: ["Go", "Gin", "MySQL", "JWT"],
     desc: "A lightweight REST API for managing event lifecycles. Users can register/cancel attendance and perform full CRUD operations. Built using Go Modules.",
     github: "https://github.com/Eslam-Amin/Event-Management-Api",
-    order: 3
+    order: 6
   },
   {
     title: "Car Selling API",
@@ -218,7 +245,7 @@ const projects = [
     tech: ["NestJS", "TypeORM", "MySQL", "Redis"],
     desc: "Comprehensive REST API for car sales reports. Features In-Memory caching for speed, extensive Unit/E2E testing, and a modular architecture.",
     github: "https://github.com/Eslam-Amin/Car-Selling-Api",
-    order: 4
+    order: 7
   },
   {
     title: "Restaurant Management API",
@@ -226,7 +253,7 @@ const projects = [
     tech: ["NestJS", "MongoDB", "Swagger"],
     desc: "A scalable system for managing restaurants and user data. Fully documented using Swagger UI for easy frontend integration.",
     github: "https://github.com/Eslam-Amin/Restaurant-Management-Api",
-    order: 5
+    order: 8
   },
   {
     title: "OneFurever",
@@ -237,14 +264,14 @@ const projects = [
     googlePlay:
       "https://play.google.com/store/apps/details?id=com.neon.furreverapp",
     appStore: "https://apps.apple.com/eg/app/onefurever/id6741108135",
-    order: 6
+    order: 9
   },
   {
     title: "HAJJO E-Commerce",
     date: "July 2024 - Sep 2024",
     tech: ["Node.js", "Express", "Redis", "PayMob"],
     desc: "Backend server built from scratch for a suits e-commerce brand. Implemented Redis caching to optimize product retrieval speeds and integrated local payment gateways.",
-    order: 7
+    order: 10
   },
   {
     title: "o'Curls",
@@ -252,7 +279,7 @@ const projects = [
     tech: ["Node.js", "Express", "MongoDB", "PayMob"],
     desc: "E-commerce solution for hair products. Key contribution involved upgrading the payment infrastructure from legacy iframes to Unified Checkout.",
     link: "https://o-curls.com",
-    order: 8
+    order: 11
   },
   {
     title: "Portfolio v1.0 (Legacy)",
@@ -261,7 +288,7 @@ const projects = [
     desc: "My original frontend-focused portfolio. Archived here to demonstrate my progression into backend engineering.",
     github: "https://github.com/Eslam-Amin/PersonalPortfolio",
     demo: "https://eslam-amin-portfolio.netlify.app/",
-    order: 9
+    order: 12
   },
   {
     title: "Social Network",
@@ -270,7 +297,7 @@ const projects = [
     desc: "A social platform mimicking the classic Facebook experience. Features real-time messaging using Socket.io and a reactive frontend.",
     github: "https://github.com/Eslam-Amin/SocialNetworkBackend",
     demo: "https://social-network-mern.netlify.app",
-    order: 10
+    order: 13
   },
   {
     title: "Market Backend Service",
@@ -278,7 +305,7 @@ const projects = [
     tech: ["Node.js", "MySQL", "MongoDB", "JWT"],
     desc: "A complex system managing branches, cashiers, and receipts. Demonstrates ability to work with hybrid database architectures (SQL & NoSQL).",
     github: "https://github.com/Eslam-Amin/Market",
-    order: 11
+    order: 14
   },
   {
     title: "Explorer Enthusiast",
@@ -286,7 +313,7 @@ const projects = [
     tech: ["Node.js", "MapBox", "Pug", "MongoDB"],
     desc: "Tour management application featuring geo-spatial data visualization. Integrated MapBox API to display tour locations.",
     github: "https://github.com/Eslam-Amin/Explorer-Enthusiast",
-    order: 12
+    order: 15
   }
 ];
 
