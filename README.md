@@ -1,21 +1,21 @@
-# 🚀 Personal Portfolio | Eslam Amin
+# Personal Portfolio | Eslam Amin
 
 <img width="1825" height="746" alt="image" src="https://github.com/user-attachments/assets/7c97c896-089c-479f-bc26-e826741bf3fb" />
 A modern, responsive personal portfolio website built to showcase my projects, skills, and experience as a **Backend Engineer** — powered by a dynamic **Node.js + Express + MongoDB** backend.
 
 Designed with a focus on clean UI/UX, performance, and accessibility.
 
-## 🔗 Live Demo
+## Live Demo
 **[Visit Portfolio](https://eslam-amin.github.io/Portfolio/)**
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * **Frontend:** [React.js](https://reactjs.org/), [Tailwind CSS](https://tailwindcss.com/), [Lucide React](https://lucide.dev/)
 * **Backend:** [Node.js](https://nodejs.org/), [Express.js](https://expressjs.com/), [Mongoose](https://mongoosejs.com/), [MongoDB](https://www.mongodb.com/)
 * **Deployment:** GitHub Pages (Frontend)
 * **Package Manager:** npm
 
-## 📂 Project Structure
+## Project Structure
 
 ```bash
 my-portfolio/
@@ -41,7 +41,7 @@ my-portfolio/
     └── package.json
 ```
 
-## 🔌 REST API Endpoints
+## REST API Endpoints
 
 | Method | Endpoint | Description |
 | :--- | :--- | :--- |
@@ -57,7 +57,7 @@ my-portfolio/
 | `GET` / `POST` | `/api/projects` | List or create portfolio projects |
 | `PUT` / `DELETE` | `/api/projects/:id` | Update or delete a portfolio project |
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Start the Backend Server
 
@@ -79,7 +79,7 @@ npm start
 
 Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-## 📬 Contact
+## Contact
 
 **Eslam Amin** - Backend Engineer
 
