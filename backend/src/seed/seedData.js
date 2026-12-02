@@ -129,11 +129,11 @@ const experience = [
   {
     company: "Eveenty",
     role: "Mid-Level Backend Developer",
-    duration: "July 2026 - Present",
+    duration: "July 2026 - Dec 2026",
     type: "Remote",
     location: "Toronto, Canada",
     description:
-      "Engineering scalable backend services and asynchronous distributed workflows for event technology solutions in Toronto, Canada. Leveraging Node.js, Express.js, TypeScript, PostgreSQL, and TypeORM for performant relational data modeling, Redis and BullMQ for reliable background job processing and message queues, Jest for robust test coverage, and Docker for containerized deployment.",
+      "Engineered scalable backend services and asynchronous distributed workflows for event technology solutions in Toronto, Canada. Leveraged Node.js, Express.js, TypeScript, PostgreSQL, and TypeORM for performant relational data modeling, Redis and BullMQ for reliable background job processing and message queues, Jest for robust test coverage, and Docker for containerized deployment.",
     order: 1
   },
   {
