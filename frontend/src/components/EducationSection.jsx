@@ -3,7 +3,11 @@ import { useQuery } from "@tanstack/react-query";
 import { GraduationCap } from "lucide-react";
 import SectionTitle from "./SectionTitle";
 import { EducationShimmer } from "./Shimmer";
-import { fetchEducation, getFallbackSectionData } from "../services/api";
+import {
+  fetchEducation,
+  getFallbackSectionData,
+  sortByOrder
+} from "../services/api";
 import { education as fallbackEducation } from "../data/portfolioData";
 import { usePortfolioContext } from "../context/PortfolioContext";
 
@@ -48,12 +52,13 @@ const EducationSection = () => {
   }, [data, isError]);
 
   const showShimmer = isLoading && !warmupData && !data;
-  const educationList =
+  const educationList = sortByOrder(
     Array.isArray(data) && data.length > 0
       ? data
       : Array.isArray(warmupData) && warmupData.length > 0
       ? warmupData
-      : defaultList;
+      : defaultList
+  );
 
   return (
     <section className="mb-24">

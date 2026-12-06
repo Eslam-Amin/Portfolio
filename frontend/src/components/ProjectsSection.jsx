@@ -11,7 +11,11 @@ import {
 } from "lucide-react";
 import SectionTitle from "./SectionTitle";
 import { ProjectsShimmer } from "./Shimmer";
-import { fetchProjects, getFallbackSectionData } from "../services/api";
+import {
+  fetchProjects,
+  getFallbackSectionData,
+  sortByOrder
+} from "../services/api";
 import { projects as fallbackProjects } from "../data/portfolioData";
 import { usePortfolioContext } from "../context/PortfolioContext";
 
@@ -75,12 +79,13 @@ const ProjectsSection = () => {
   };
 
   const showShimmer = isLoading && !warmupData && !data;
-  const projects =
+  const projects = sortByOrder(
     Array.isArray(data) && data.length > 0
       ? data
       : Array.isArray(warmupData) && warmupData.length > 0
       ? warmupData
-      : fallbackProjects;
+      : fallbackProjects
+  );
 
   const visibleProjects = getVisibleProjects(projects, showAll);
   const hiddenCount = Math.max(0, projects.length - INITIAL_PROJECT_COUNT);

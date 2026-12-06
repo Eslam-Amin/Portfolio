@@ -4,6 +4,18 @@ const API_BASE_URL =
 const SNAPSHOT_URL = `${process.env.PUBLIC_URL || ""}/portfolio.json`;
 const SECTION_CACHE_PREFIX = "eslam_portfolio_section_";
 
+// Sort section items by numeric `order` ascending (items without `order` go last)
+export const sortByOrder = (items) => {
+  if (!Array.isArray(items)) return [];
+  return [...items].sort((a, b) => {
+    const orderA =
+      typeof a?.order === "number" ? a.order : Number.MAX_SAFE_INTEGER;
+    const orderB =
+      typeof b?.order === "number" ? b.order : Number.MAX_SAFE_INTEGER;
+    return orderA - orderB;
+  });
+};
+
 let snapshotPromise = null;
 
 // Load static snapshot file (public/portfolio.json) once and memoize

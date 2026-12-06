@@ -3,7 +3,11 @@ import { useQuery } from "@tanstack/react-query";
 import { MapPin } from "lucide-react";
 import SectionTitle from "./SectionTitle";
 import { ExperienceShimmer } from "./Shimmer";
-import { fetchWorkExperience, getFallbackSectionData } from "../services/api";
+import {
+  fetchWorkExperience,
+  getFallbackSectionData,
+  sortByOrder
+} from "../services/api";
 import { experience as fallbackExperience } from "../data/portfolioData";
 import { usePortfolioContext } from "../context/PortfolioContext";
 
@@ -48,12 +52,13 @@ const ExperienceSection = () => {
   }, [data, isError]);
 
   const showShimmer = isLoading && !warmupData && !data;
-  const experience =
+  const experience = sortByOrder(
     Array.isArray(data) && data.length > 0
       ? data
       : Array.isArray(warmupData) && warmupData.length > 0
       ? warmupData
-      : fallbackExperience;
+      : fallbackExperience
+  );
 
   return (
     <section className="mb-24">
