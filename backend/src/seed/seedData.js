@@ -127,16 +127,6 @@ const skills = {
 
 const experience = [
   {
-    company: "Eveenty",
-    role: "Mid-Level Backend Developer",
-    duration: "July 2026 - Dec 2026",
-    type: "Remote",
-    location: "Toronto, Canada",
-    description:
-      "Engineered scalable backend services and asynchronous distributed workflows for event technology solutions in Toronto, Canada. Leveraged Node.js, Express.js, TypeScript, PostgreSQL, and TypeORM for performant relational data modeling, Redis and BullMQ for reliable background job processing and message queues, Jest for robust test coverage, and Docker for containerized deployment.",
-    order: 1
-  },
-  {
     company: "OneFurever",
     role: "Backend Developer",
     duration: "Dec 2025 - Present",
@@ -144,6 +134,16 @@ const experience = [
     location: "Cairo, Egypt",
     description:
       "Leading the architectural refactoring of a pet-focused social media platform, migrating from traditional routes to a Modular Architecture. Enhanced system performance and reliability by implementing a dedicated Service Layer to decouple business logic from controllers.",
+    order: 1
+  },
+  {
+    company: "Eveenty",
+    role: "Mid-Level Backend Developer",
+    duration: "July 2026 - Dec 2026",
+    type: "Remote",
+    location: "Toronto, Canada",
+    description:
+      "Engineered scalable backend services and asynchronous distributed workflows for event technology solutions in Toronto, Canada. Leveraged Node.js, Express.js, TypeScript, PostgreSQL, and TypeORM for performant relational data modeling, Redis and BullMQ for reliable background job processing and message queues, Jest for robust test coverage, and Docker for containerized deployment.",
     order: 2
   },
   {
